@@ -1,0 +1,2 @@
+# wp_securing_agentic_ai_in_insurance
+securing_agentic_ai_in_insurance white paper code for LaTeX
